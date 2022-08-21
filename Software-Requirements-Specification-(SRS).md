@@ -23,31 +23,31 @@ The product will be a standalone application and may be run on multiple systems 
 Some key features of the product will be, login portal, dashboard, profile management, research/thesis paper. Profiling management includes profile of ICT departments’ students, teachers & admins. From the dashboard everyone will be able to see notices like, exam schedule, events, club activities etc. Research and thesis papers will also be accessible from the system. But to access these papers you will need to create a profile first.
 ## 2.3	User Classes and Characteristics
 The target audience for the system is the ICT departments’ Administrators, students, faculty, external, staff(technical/non-technical). The user for this system are:
-•	Administrator: The super user of the system. Mainly focuses on administrative and academic related issues.
-•	Student: A user with limited access right.
-•	Faculty: A user with academic access right.
-•	Staff: A user with technical access rights.
-•	External user: User of other departments with limited access right.
+* Administrator: The super user of the system. Mainly focuses on administrative and academic related issues.
+* Student: A user with limited access right.
+* Faculty: A user with academic access right.
+* Staff: A user with technical access rights.
+* External user: User of other departments with limited access right.
 ## 2.4	Operating Environment
 This system can be run on any web browser with stable internet connection. As it is a web-based system, it doesn’t have any constrain on the operating system that the user is using. And it can be run on any modern devices like, mobile phone, desktop, laptop, pad. 
 ## 2.5	Design and Implementation Constraints
 The current constrains on the project are related to the provision of these resources:
-•	As we are bound on time, we may not be able to fully develop the system with all the features and functions.
-•	Our team has only hand full of developers, it will be hard for us to develop the software as we want.
-•	To test, host and run the system we will need money which is also a constrain.
-•	The web portal will be constrained by the capacity of the database. 
-•	The user cannot change their details without getting permission from the admin.
-•	The internet connection is also a constraint for the application. Since the application cannot be run without the internet.
+* As we are bound on time, we may not be able to fully develop the system with all the features and functions.
+* Our team has only hand full of developers, it will be hard for us to develop the software as we want.
+* To test, host and run the system we will need money which is also a constrain.
+* The web portal will be constrained by the capacity of the database. 
+* The user cannot change their details without getting permission from the admin.
+* The internet connection is also a constraint for the application. Since the application cannot be run without the internet.
 
 ## 2.6	User Documentation
 User can access the system with a stable internet connection and a web browser. User will have to type the URL for the system, and they will be presented with the system.
 
 ## 2.7	Assumptions and Dependencies
-Several factors that may affect the requirements specified in the SRS include:
-•	It is assumed that every user will have a profile in the system according to their access limit.
-•	The complaints and the feedback given by the students and other members of the department are assumed to be reliable.
-•	The schedule for the exam, registration window	will be open for only few days only after these pages will be inactive until next exam or registration period.
-•	In the case that the project is delayed, there are some requirements that could be transferred to the next version of the application. Those requirements are to be deployed in the 2nd release. 
+* Several factors that may affect the requirements specified in the SRS include:
+* It is assumed that every user will have a profile in the system according to their access limit.
+* The complaints and the feedback given by the students and other members of the department are assumed to be reliable.
+* The schedule for the exam, registration window	will be open for only few days only after these pages will be inactive until next exam or registration period.
+* In the case that the project is delayed, there are some requirements that could be transferred to the next version of the application. Those requirements are to be deployed in the 2nd release. 
 # 3.	System Features
 ## 3.1	Login into Portal
 In this feature, the user can login into the system by providing their respective ID and password to the portal which are unique and provided by the university.
@@ -92,14 +92,14 @@ Purpose: Outsiders and new audiences, for example freshers, will be familiar wit
 ## 4.1	User Interfaces
 When a user accesses the web portal for the very first time, the 'Home Page' of the portal should display a button that allows them to log in. If a user has not yet registered, they should be able to do so on the page where they log in if they are using this feature. In addition to that, there will be a remember me button. Users will be able to view the most recent notices posted by departments, as well as achievements, club activities, and other news and events, on the homepage of the website. We are going to add various features to the navigation bar, such as information about the department, academic information such as graduate-undergraduate programs, semester results, enrollment, course curriculum, and other similar information. The user will also be able to view the members of the administrative staff and faculty. Users will be able to view a variety of study topics and the associated works when they navigate to the research section of the website.
 ## 4.2	Hardware Interfaces
-Client End:
-Minimum RAM of 512MB or above
-Hard disk of 20GB or above
-Server End:
-Minimum RAM of 512MB or above
+Client End:<br>
+Minimum RAM of 512MB or above<br>
+Hard disk of 20GB or above<br>
+Server End:<br>
+Minimum RAM of 512MB or above<br>
 Hard disk of 20GB or above
 ## 4.3	Software Interfaces
-Compatible with any renowned browsers; for example, Google Chrome, Mozilla Firefox, Brave, Microsoft edge etc.
+Compatible with any renowned browsers; for example, Google Chrome, Mozilla Firefox, Brave, Microsoft edge etc.<br>
 Need text editor, HTML, CSS, JavaScript, bootstrap, react.js, firebase.
 ## 4.4	Communications Interfaces
 Internet will be used to facilitate communication between the client and server. Initially, HTTP is used as the protocol.
