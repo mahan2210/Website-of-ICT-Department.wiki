@@ -43,7 +43,7 @@ The current constrains on the project are related to the provision of these reso
 User can access the system with a stable internet connection and a web browser. User will have to type the URL for the system, and they will be presented with the system.
 
 ## 2.7	Assumptions and Dependencies
-* Several factors that may affect the requirements specified in the SRS include:
+Several factors that may affect the requirements specified in the SRS include:
 * It is assumed that every user will have a profile in the system according to their access limit.
 * The complaints and the feedback given by the students and other members of the department are assumed to be reliable.
 * The schedule for the exam, registration window	will be open for only few days only after these pages will be inactive until next exam or registration period.
