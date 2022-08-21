@@ -11,10 +11,10 @@ There are different types of intended audience for this document, such as develo
 ## 1.3	Project Scope
 This software system will be a website for the department of ICT. This software will ensure to maximize the throughput of the administrative, academic and overall productivity by providing tools to assist the ICT department. This system will be easy to use and understand while providing with users need.  It is a user-friendly portal to interact, manage and access information. 
 ## 1.4	References
-1. [Software requirements specification - Wikipedia," 17 July 2014. [Online].](https://en.wikipedia.org/wiki/Software_requirements_specification.)
-2. [Software Requirements Specifications- Web Publishing System](http://www.cse.msu.edu/~chengb/RE-491/Papers/SRSExample-webapp.doc)
-3.[Software Requirement Specification SRS Document in hindi/urdu | SoftwareEngineering](https://www.youtube.com/watch?v=4fYy4l3sSKUhttps://www.youtube.com/watch?v=4fYy4l3sSKU)
-4.[College Management System Project SRS Download | T4Tutorials.com](https://t4tutorials.com/college-management-system-project-srs-download)
+* [Software requirements specification - Wikipedia," 17 July 2014. [Online].](https://en.wikipedia.org/wiki/Software_requirements_specification)
+* [Software Requirements Specifications- Web Publishing System](http://www.cse.msu.edu/~chengb/RE-491/Papers/SRSExample-webapp.doc)
+* [Software Requirement Specification SRS Document in hindi/urdu | SoftwareEngineering](https://www.youtube.com/watch?v=4fYy4l3sSKUhttps://www.youtube.com/watch?v=4fYy4l3sSKU)
+* [College Management System Project SRS Download | T4Tutorials.com](https://t4tutorials.com/college-management-system-project-srs-download)
 
 # 2.	Overall Description
 ## 2.1	Product Perspective
@@ -112,4 +112,33 @@ Atomic operations will take place to maintain data integrity. Token based author
 The user privilege will be maintained strictly to ensure security. Users will be provided with three distinct roles to login to this website. The admin panel of the website will have access to majority of the data in the database. Teachers and students will also get their respective access to the database. A token-based authorization will ensure further security measures of this website.
 ## 5.4	Software Quality Attributes
 Correctness, Reliability, Adequacy, Learnability, Robustness, Maintainability, Readability, Extensibility, Testability, Efficiency, Portability will be maintained. 
+# 6.	Other Requirements
+## Appendix A: Glossary
+Acronyms and Abbreviation
+* API : Application Programming Interface
+* XML: Extensible Markup Language
+* DBMS:  Database Management System
+* IEEE: Institute of Electrical and Electronics Engineers
+* Kbps: Kilo-Byte Per Second
+* HTML: Hypertext Markup Language
+* CSS: Cascading Style Sheets
+* GUI: Graphical User Interface
+* Mbps: Mega-Byte Per Second
+* OS: Operating System
+* RAM: Random Acess System
+* SDLC: Software Development Life Cycle
+* URL: Universal Resource Locator
+
+## Appendix B: Definitions
+* Browser:  Software used to view hypertext documents. Ex: Mozilla, chrome, edge.
+* HTML: Hyper Text Markup Language. Used in graphical layout of a document.
+* JavaScript: A high level, dynamic, interpreted programming language.
+* MongoDB: Relational database model.
+
+
+
+
+***
+
+
 
