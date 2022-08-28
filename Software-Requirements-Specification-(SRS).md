@@ -75,7 +75,7 @@ Purpose: After entering this module, user will have access to all academic conte
 The user can request for different types of approvals like certificates after graduation, vehicle pass allowance, allowance for sitting in the exam etc. After filling the given format, the request will be sent to the administrative department for verification of request. After the verification, the user can get the response.
 Purpose: This feature makes the process more convenient, swift, and less laborious.
 ## 3.9	Feedback
-By selecting the domain: Academics, Administration, Hostel, Mess, Transportation, one can file a complaint or provide feedback via text form. The department head will respond appropriately.
+By selecting the domain: Academics, Administration, Hostel, one can file a complaint or provide feedback via text form. The department head will respond appropriately.
 Purpose: Informing authority having less effort.
 ## 3.10	 Result
 By logging into the site, students can view their results from previous semesters, generate a PDF file, and print it. Users are unable to view the results of other students. Also, they will be notified by pop-up notification
