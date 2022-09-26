@@ -27,4 +27,4 @@ Actions
 |Documentation-2   |    SH                     |   22/09/2022 |
 |Login / SignUp  |    MF                     |   22/09/2022 |
 |About Us   |    FI                     |   23/09/2022 |
-|Notice  |    FJ                     |   24/09/2022 |
+|Notice Board |    FJ                     |   24/09/2022 |
