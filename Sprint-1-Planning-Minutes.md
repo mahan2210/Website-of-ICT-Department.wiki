@@ -15,8 +15,9 @@ Actions
 3. Create a Login page.
 4. Document project details in GitHub wiki pages.
 5. Create Home page.
-6. Create About us page.
-7. Do other front-end designs.
+6. Create People page.
+7. Create About us page.
+7. Do other front-end designs...eg. Notice Board
 
 |Action     |  Allocated team member(s) |    deadline  |
 |-----------|---------------------------|--------------|
